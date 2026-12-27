@@ -1,6 +1,6 @@
 # isfvert
 
-**Projet dormant.** Le site est encore en ligne. Next est passé de 13.4.4 à 16.4.6 (React 19)
+**Projet dormant.** Le site est encore en ligne. Next est passé de 13.4.4 à 16 (React 19)
 pour les failles de sécurité, sans rien changer d'autre au site.
 
 ## Ce qu'il faut savoir avant d'y toucher
